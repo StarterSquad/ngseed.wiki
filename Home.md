@@ -1,1 +1,1 @@
-Welcome to the angularjs-requirejs-seed wiki!
+We use **ngseed** for develop client-server web-applications. 
