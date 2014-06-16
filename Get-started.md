@@ -1,1 +1,0 @@
-We use **ngseed** for develop client-server web-applications. 
