@@ -1,6 +1,6 @@
 **ngseed** uses a modular paradigm according to which each component should be isolated into a module.
 
-Here is example of how modules should be into a project:
+Here is an example of how project "modules" folder should look:
 
 - modules/
    - common
@@ -10,12 +10,15 @@ Here is example of how modules should be into a project:
    - ui
 
 ### "common" module
-The "common" module is actually a place for collection of small modules - a container for most used global directives, filters and services.
+The "common" module is actually a collection of small modules - a container for most used global directives, filters and services.
 
 As a rule when project is already under development, it's likely to see there `directives.js` and `filters.js` files. Some large directives or filters should be placed into own file in `common` folder like `common/reset-form-directive.js`.
 
 ### "ui" module
 Just like a "common" module, this one is a container for sub-modules that solve ui/ux problems. For example, sub-module "ui/menu" is a standalone module that introduces menu directive.
+
+### "resources" module
+Is another collection of modules intended to encapsulate communication with a backend. This approach fits nice REST APIs. Following it you should create a module with ["ngResource"](https://docs.angularjs.org/api/ngResource/service/$resource) object (it can also be custom implementation of resource) per each API endpoint, and talk to API only through these modules.
 
 ### ModuleA..Z
 All modules in **ngseed** should be defined in a certain way.
