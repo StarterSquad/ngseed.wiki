@@ -2,6 +2,8 @@
 
 The basic modules structure is:
 
-* modules
+* modules/
+   * common
    * moduleA
    * moduleB
+   * ui
