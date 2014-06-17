@@ -1,13 +1,14 @@
 **ngseed** uses a modular paradigm according to which each component should be isolated into a module.
 
 Here is an example of how project "modules" folder should look:
-
+```
 - modules/
-   - common
-   - moduleA
-   - moduleB
-   - resources
-   - ui
+   - common/
+   - moduleA/
+   - moduleB/
+   - resources/
+   - ui/
+```
 
 ### "common" module
 The "common" module is actually a collection of small modules - a container for most used global directives, filters and services.
