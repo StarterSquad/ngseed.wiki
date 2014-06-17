@@ -33,4 +33,6 @@ Every module has:
 
 **Naming**
 
-Name of a module and its files is no less important than the structure itself. Try your best to find a good condensed name that describes exactly what a module is doing. For example we want create a module that has own page with calendar, so name of module will be `calendar` (simple one, huh?).
+Name of a module and its files is no less important than the structure itself. Try your best to find a good condensed name that describes exactly what a module is doing.
+
+Modules names should be chained and separated by `.` (dot), i.e. we always have root module `app` (or your application's abbreviation which is not longer 4 symbols) and modules for calendar and settings, so their names are `app.calendar` and `app.settings`. In turn, `app.settings` might has `app.settings.general` sub-module etc.
