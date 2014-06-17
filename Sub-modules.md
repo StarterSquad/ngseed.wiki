@@ -1,0 +1,1 @@
+Sub-modules are exactly the same like usual modules, but they're used as a nested modules. For example there is `settings` module and it contains `settings/general`, `settings/profile` and `settings/notifications`.
