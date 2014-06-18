@@ -42,7 +42,7 @@ Every module has:
 - `index.js` -- *loader/entry point. It's used to include the module into another module*
 - `module.js` -- *module definition and setup of external dependencies*
 - Other module components go into own files -- *services, directive, filters, templates and etc*
-- [Sub-modules](https://github.com/StarterSquad/ngseed/wiki/Sub-modules) (optional)
+- Sub-modules (optional)
 
 In order...
 
@@ -54,7 +54,15 @@ TODO
 
 TODO
 
+### Others components
+
+TODO
+
+### Sub-modules
+
+See [sub-modules](https://github.com/StarterSquad/ngseed/wiki/Sub-modules) page.
+
 ## Stripped-down Alternative Structure
 
 - `index.js`
-- [Sub-modules](https://github.com/StarterSquad/ngseed/wiki/Sub-modules) (optional)
+- Sub-modules (optional)
